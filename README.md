@@ -1,20 +1,24 @@
-<<<<<<< HEAD
-# intern_dashboard
+# 🎯 Flutter Intern Dashboard App
 
-A new Flutter project.
+A simple Flutter app simulating an intern fundraising dashboard with mock data.
 
-## Getting Started
+## 🚀 Features
+- Login UI
+- Dashboard showing:
+  - Intern Name
+  - Referral Code
+  - Total Donations
+  - Rewards (Badges)
+- Leaderboard with mock scores
+- Announcements page
 
-This project is a starting point for a Flutter application.
 
-A few resources to get you started if this is your first Flutter project:
+## 📦 Built With
+- Flutter
+- Material Design
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+---
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
-=======
-# intern_dashboard
->>>>>>> 705fcf917a669b1299340f633714097bfe28d36f
+✅ Submit this public repo link in your Google Form:
+https://github.com/YOUR_USERNAME/intern_dashboard
+
